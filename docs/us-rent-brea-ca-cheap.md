@@ -1,0 +1,13 @@
+# 39 Cheap Apartments for Rent in Brea, CA Under $2,300
+
+> Cheap Apartments for Rent in Brea, CA: 39 listings, from $1,379. Median $2,025/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+## Key findings
+
+1. Cheap Apartments for Rent in Brea, CA: 39 listings, from $1,379. Median $2,025/mo. Prices in USD per month. Figures from active listings, without duplicates.
+2. What is the median rent of cheap apartments for rent in Brea, CA? There are 39 cheap apartments for rent in Brea, CA today. The median rent is $2,025 per month; 8 in 10 are between $1,399 and $2,247. Per sq ft: $3.17.
+3. How many cheap apartments for rent in Brea, CA are there? 39 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/brea-ca/cheap](https://www.aptologia.com/us/rent/brea-ca/cheap)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

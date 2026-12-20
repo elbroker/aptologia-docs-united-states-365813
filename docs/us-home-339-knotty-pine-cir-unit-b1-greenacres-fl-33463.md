@@ -1,0 +1,15 @@
+# 339 Knotty Pine Cir #B1, Greenacres, FL 33463
+
+> 339 Knotty Pine Cir #B1, Greenacres, FL 33463 is a 937 sq ft condo built in 1981. It last sold in June 2025 for $125,000.
+
+## At a glance
+
+1. What ZIP code is 339 Knotty Pine Cir #B1 in? ZIP code 33463, in Palm Beach County.
+2. 339 Knotty Pine Cir #B1, Greenacres, FL 33463 is a 937 sq ft condo built in 1981. It last sold in June 2025 for $125,000.
+3. When was 339 Knotty Pine Cir #B1 last sold? In June 2025, for $125,000.
+4. How much is 339 Knotty Pine Cir #B1 worth? Its assessed value is $104,424. The price it sells for can be different.
+5. When was 339 Knotty Pine Cir #B1 built? It was built in 1981.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/339-knotty-pine-cir-unit-b1-greenacres-fl-33463](https://www.aptologia.com/us/home/339-knotty-pine-cir-unit-b1-greenacres-fl-33463)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
